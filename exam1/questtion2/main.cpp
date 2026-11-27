@@ -13,7 +13,7 @@ public:
     Book()
     {
         title = " ";
-        price = 0.0f;             //不加f的话编译器可能会报错
+        price = 0.0f;            
         stock = 0;
     }
 
